@@ -1,0 +1,296 @@
+</section>
+
+<!-- Bize Ulaşın Bölümü (Takımımızdan Sonra) -->
+<section class="contact-section fade-in" style="margin-top:40px;">
+    <div class="contact-flex">
+        <div class="contact-info">
+            <h3>Bize Ulaşın</h3>
+            <p>Projemiz, iş birliği fırsatları veya önerileriniz için bizimle iletişime geçebilirsiniz.<br>
+            E-posta: <a href="mailto:info@kayseri2050.com">info@kayseri2050.com</a><br>
+            Telefon: <a href="tel:+903521234567">+90 352 123 45 67</a></p>
+        </div>
+        <div class="contact-map">
+            <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=35.3213%2C38.7205%2C35.3213%2C38.7205&amp;layer=mapnik" style="border:1px solid #ccc; width:100%; height:220px; border-radius:10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Kayseri Harita"></iframe>
+        </div>
+    </div>
+</section>
+
+</section>
+
+
+</section>
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+	<script>
+	// Tüm animasyon sınıfları için Intersection Observer
+	document.addEventListener('DOMContentLoaded', function() {
+		const animClasses = ['fade-in', 'slide-in-left', 'slide-in-right', 'zoom-in'];
+		const allAnimEls = document.querySelectorAll(animClasses.map(cls => '.'+cls).join(','));
+		const observer = new window.IntersectionObserver((entries) => {
+			entries.forEach(entry => {
+				if (entry.isIntersecting) {
+					entry.target.classList.add('visible');
+					observer.unobserve(entry.target);
+				}
+			});
+		}, { threshold: 0.15 });
+		allAnimEls.forEach(el => observer.observe(el));
+	});
+	</script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Kayseri 2050</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+</body>
+</html>
+	<!-- Gezinme Çubuğu -->
+	<nav class="navbar">
+		<a href="#" class="logo">Kayseri 2050</a>
+		<span class="logo-with-svg">
+			<svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" class="site-logo-svg" aria-label="Kayseri 2050 Logo">
+				<circle cx="19" cy="19" r="18" fill="#1e3a8a" stroke="#60a5fa" stroke-width="2"/>
+				<path d="M10 25 Q19 10 28 25" stroke="#fff" stroke-width="2.5" fill="none"/>
+				<circle cx="19" cy="19" r="5" fill="#60a5fa"/>
+			</svg>
+		</span>
+		<ul class="nav-links">
+			<li><a href="#about">Hakkında</a></li>
+			<li><a href="#problems">Sorunlar</a></li>
+			<li><a href="#solutions">Çözümler</a></li>
+		</ul>
+	</nav>
+
+	<!-- Hakkımızda Bölümü -->
+	<section class="about-us slide-in-left" id="about">
+		<div class="about-container">
+			<div class="circular-image">
+				<img src="https://elmaaltshift.com/wp-content/uploads/2024/03/vitra-elmaaltshift-4.jpg" alt="Geri Dönüştürülmüş Seramik Görseli">
+			</div>
+			<div class="about-text">
+				<h2>Hakkımızda</h2>
+				<p>
+					Biz atık tekstil ürünlerini yeniden değerlendirerek onları seramik ve yapı malzemelerine dönüştürüyoruz. Hem çevreyi koruyor hem de topluma istihdam fırsatları sağlıyoruz. Sürdürülebilir bir gelecek için çalışıyoruz 🌱
+				</p>
+			</div>
+		</div>
+	</section>
+
+
+
+
+
+
+<!-- Projeler ve Farkındalıklar Bölümü -->
+
+	<!-- Sorunlar Bölümü -->
+	<section class="problems slide-in-right" id="problems">
+		<h2>Karşılaştığımız Sorunlar</h2>
+		<div class="problems-container">
+			<div class="problem-item">
+				<img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="Çevre Kirliliği">
+				<h3>Çevre Kirliliği ve Atık Yönetimi</h3>
+				<p>
+					Her yıl milyonlarca ton tekstil atığı, doğaya kontrolsuzce bırakılıyor. Bu atıklar, toprak ve su kaynaklarını kirleterek ekosisteme ciddi zararlar veriyor. Özellikle sentetik içerikli tekstil ürünleri, doğada çözünmeden uzun yıllar kalabiliyor ve mikroplastik kirliliğine yol açıyor. Atıkların birikmesi, şehirlerde çöp dağlarının oluşmasına ve çevre sağlığının tehdit edilmesine neden oluyor.
+				</p>
+			</div>
+			<div class="problem-item">
+				   <img class="ekonomik-zorluklar-img" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Ekonomik Zorluklar - İllüstrasyon (Ekonomi)">
+				<h3>Ekonomik Zorluklar ve Hammadde Maliyeti</h3>
+				<p>
+					Artan yapı malzemesi maliyetleri, inşaat sektöründe sürdürülebilirliği zorlaştırıyor. Geleneksel hammaddelerin fiyatlarındaki yükseliş, küçük ve orta ölçekli işletmelerin rekabet gücünü azaltıyor. Tekstil atıklarının değerlendirilmemesi, hem ekonomik kayıplara hem de yeni iş fırsatlarının kaçırılmasına yol açıyor. Oysa atıkların dönüştürülmesi, düşük maliyetli ve yenilikçi malzeme üretimi için büyük bir potansiyel sunuyor.
+				</p>
+			</div>
+			<div class="problem-item">
+				<img src="https://azkarbon.com/image/cache/catalog/blog/iklimlendirme-2120x800w.webp" alt="Toplumsal ve Sosyal Etkiler">
+				<h3>Toplumsal ve Sosyal Etkiler</h3>
+				<p>
+					Atık tekstil sorunu yalnızca çevreyi değil, toplumu da etkiliyor. İşsizlik oranlarının artması, özellikle geri dönüşüm sektöründe yeterli istihdamın sağlanamamasıyla daha da büyüyor. Atıkların dönüştürülmesiyle yeni iş alanları açılabilir, toplumsal farkındalık artırılabilir ve sürdürülebilir kalkınma hedeflerine katkı sağlanabilir. Bu süreç, hem ekonomik hem de sosyal açıdan toplumun güçlenmesine olanak tanır.
+				</p>
+			</div>
+			</div>
+					 </section>
+
+	<!-- Çözümler Bölümü -->
+	<section class="features zoom-in" id="solutions">
+		<h2>Yenilikçi Çözümlerimiz</h2>
+		<p>Tekstil atıklarını dönüştürerek sürdürülebilir yapı malzemeleri üretiyoruz. Çevreye ve ekonomiye katkı sağlıyoruz.</p>
+		<div class="grid-container">
+					<div class="grid-item">
+						<img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="Çevre Dostu Malzeme">
+						<h3>Çevre Dostu</h3>
+						<p>
+							Atık tekstil ürünlerinin geri dönüştürülerek yapı malzemelerine dönüştürülmesi, çevreye olan olumsuz etkileri en aza indirir. Bu çözüm sayesinde, doğaya bırakılan tekstil atıkları azaltılır, doğal kaynakların korunmasına katkı sağlanır ve karbon ayak izi düşürülür. Ayrıca, sürdürülebilir üretim süreçleriyle ekosistemin dengesi korunur ve gelecek nesillere daha yaşanabilir bir çevre bırakılır.
+						</p>
+					</div>
+					<div class="grid-item">
+						<img src="https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F663517%2Fdown_arrow1.jpg&amp;w=2000&amp;op=resize" alt="Ekonomik Çözüm">
+						<h3>Ekonomik</h3>
+						<p>
+							Tekstil atıklarının yapı sektöründe hammadde olarak kullanılması, geleneksel malzemelere kıyasla maliyetleri önemli ölçüde düşürür. Bu sayede hem üreticiler hem de tüketiciler için daha ekonomik çözümler sunulur. Ayrıca, atıkların değerlendirilmesiyle yeni iş alanları açılır ve yerel ekonomiye katkı sağlanır. Ekonomik sürdürülebilirlik, toplumun refah seviyesini artırır.
+						</p>
+					</div>
+					<div class="grid-item">
+						<img src="https://azkarbon.com/image/cache/catalog/blog/iklimlendirme-2120x800w.webp" alt="Yenilikçi Teknoloji">
+						<h3>Yenilikçi</h3>
+						<p>
+							Geliştirilen yeni teknolojiler sayesinde, tekstil atıklarından yüksek dayanımlı ve fonksiyonel yapı malzemeleri üretilebilmektedir. Bu yenilikçi yaklaşım, hem inşaat sektöründe hem de endüstriyel tasarımda yeni ufuklar açar. Akıllı üretim teknikleri ve ileri dönüşüm uygulamaları ile hem kalite hem de verimlilik artar. Yenilikçi çözümler, sürdürülebilir kalkınmanın anahtarıdır.
+						</p>
+					</div>
+		</div>
+		</section>
+
+		<!-- Takım Bölümü -->
+		<section class="team-section slide-in-left">
+	<h2>Projeler ve Farkındalıklar</h2>
+	<div class="projects-awareness-grid">
+		<div class="pa-item" onclick="openModal(0)">
+			<img src="https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&w=400&q=80" alt="Geri Dönüşüm Atölyesi">
+			<p>Geri Dönüşüm Atölyesi</p>
+		</div>
+		<div class="pa-item" onclick="openModal(1)">
+ 			<img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Toplumsal Farkındalık Etkinliği">
+			<p>Toplumsal Farkındalık Etkinliği</p>
+		</div>
+		<div class="pa-item" onclick="openModal(2)">
+			<img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Sürdürülebilir Malzeme Sergisi">
+			<p>Sürdürülebilir Malzeme Sergisi</p>
+		</div>
+		<div class="pa-item" onclick="openModal(3)">
+			<img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=400&q=80" alt="Eğitim ve Atölye Çalışmaları">
+			<p>Eğitim ve Atölye Çalışmaları</p>
+		</div>
+		<div class="pa-item" onclick="openModal(4)">
+			<img src="https://webdosya.csb.gov.tr/db/bilecik/haberler/sifir-atik--8230-13341-20180919084708.png" alt="Atık Toplama Kampanyası">
+			<p>Atık Toplama Kampanyası</p>
+		</div>
+		<div class="pa-item" onclick="openModal(5)">
+			<img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="Geri Dönüşüm Eğitim Semineri">
+			<p>Geri Dönüşüm Eğitim Semineri</p>
+		</div>
+
+<!-- Proje/Farkındalık Modalı (Profesyonel) -->
+<div id="pa-modal" class="pa-modal" style="display:none;">
+	<div class="pa-modal-content pa-modal-animate">
+		<button class="pa-modal-close" onclick="closeModal()" aria-label="Kapat">&times;</button>
+		<div id="pa-modal-img-wrap"><img id="pa-modal-img" src="" alt="" /></div>
+		<h3 id="pa-modal-title"></h3>
+		<div id="pa-modal-text"></div>
+	</div>
+</div>
+
+<script>
+const paModalData = [
+	{
+		title: 'Geri Dönüşüm Atölyesi',
+		img: 'https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&w=400&q=80',
+		text: 'Katılımcılarımızla birlikte atık malzemeleri kullanarak yeni ürünler üretiyoruz. Bu atölyeler, hem çevre bilincini artırıyor hem de pratik geri dönüşüm tekniklerini öğretiyor.'
+	},
+	 {
+	 	title: 'Toplumsal Farkındalık Etkinliği',
+	 	img: 'https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80',
+	 	text: 'Şehrin farklı noktalarında düzenlediğimiz etkinliklerle, sürdürülebilirlik ve geri dönüşüm konularında toplumsal bilinci artırıyoruz.'
+	 },
+	{
+		title: 'Sürdürülebilir Malzeme Sergisi',
+		img: 'https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80',
+		text: 'Geri dönüştürülmüş malzemelerden üretilen yenilikçi ürünlerimizi sergileyerek, sürdürülebilir tasarımın önemini vurguluyoruz.'
+	},
+	{
+		title: 'Eğitim ve Atölye Çalışmaları',
+		img: 'https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=400&q=80',
+		text: 'Okullarda ve topluluk merkezlerinde düzenlediğimiz eğitimlerle, gençlere ve yetişkinlere çevre dostu yaşam alışkanlıkları kazandırıyoruz.'
+	},
+	 {
+	 	title: 'Atık Toplama Kampanyası',
+	 	img: 'https://webdosya.csb.gov.tr/db/bilecik/haberler/sifir-atik--8230-13341-20180919084708.png',
+	 	text: 'Şehrin çeşitli noktalarında düzenlenen kampanyalarla atık tekstil ve diğer geri dönüştürülebilir malzemeler toplanıyor, çevreye katkı sağlanıyor.'
+	 },
+	{
+		title: 'Geri Dönüşüm Eğitim Semineri',
+		img: 'https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80',
+		text: 'Uzmanlarımız tarafından verilen seminerlerle, geri dönüşümün önemi ve uygulama yöntemleri hakkında toplumsal bilinç artırılıyor.'
+	}
+];
+function openModal(idx) {
+	const data = paModalData[idx];
+	document.getElementById('pa-modal-title').textContent = data.title;
+	document.getElementById('pa-modal-img').src = data.img;
+	document.getElementById('pa-modal-img').alt = data.title;
+	document.getElementById('pa-modal-text').textContent = data.text;
+	document.getElementById('pa-modal').style.display = 'flex';
+	setTimeout(() => document.getElementById('pa-modal').classList.add('show'), 10);
+}
+function closeModal() {
+	const modal = document.getElementById('pa-modal');
+	modal.classList.remove('show');
+	setTimeout(() => { modal.style.display = 'none'; }, 250);
+}
+window.addEventListener('keydown', function(e) {
+	if (e.key === 'Escape') closeModal();
+});
+window.onclick = function(event) {
+	const modal = document.getElementById('pa-modal');
+	if (event.target === modal) closeModal();
+}
+	</script>
+	</div>
+	</section>
+
+<!-- Takım Bölümü -->
+<section class="team-section slide-in-left">
+	<h2>Takımımız</h2>
+	<h3>Alanında Uzman, Yenilikçi ve Tutkulu Ekip</h3>
+	<div class="profile-grid">
+		<div class="profile-item">
+			<img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Takım Üyesi 1">
+			<p>Ahmet Yılmaz<br><span>Proje Yöneticisi</span></p>
+		</div>
+		<div class="profile-item">
+			<img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Takım Üyesi 2">
+			<p>Elif Demir<br><span>Malzeme Mühendisi</span></p>
+		</div>
+		<div class="profile-item">
+			<img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Takım Üyesi 3">
+			<p>Mehmet Kaya<br><span>Yazılım Geliştirici</span></p>
+		</div>
+		<div class="profile-item">
+			<img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Takım Üyesi 4">
+			<p>Ayşe Şahin<br><span>Endüstriyel Tasarımcı</span></p>
+		</div>
+		<div class="profile-item">
+			<img src="https://randomuser.me/api/portraits/men/77.jpg" alt="Takım Üyesi 5">
+			<p>Burak Aksoy<br><span>İş Geliştirme</span></p>
+		</div>
+	</div>
+</section>
+
+				<!-- Sıkça Sorulan Sorular Bölümü -->
+			   <section class="faq-section slide-in-right">
+				 <h2>Sıkça Sorulan Sorular</h2>
+				 <h3>Projemiz ve süreçlerimiz hakkında merak edilenler</h3>
+				 <div class="faq-list">
+					 <div class="faq-item">
+						 <h3>Tekstil atıklarını neden yapı malzemesine dönüştürüyorsunuz?</h3>
+						 <p>Çünkü tekstil atıkları çevreye büyük zarar veriyor. Bu atıkları yapı malzemesine dönüştürmek hem çevreyi korur hem de ekonomik değer yaratır.</p>
+					 </div>
+					 <div class="faq-item">
+						 <h3>Üretilen malzemeler nerelerde kullanılabilir?</h3>
+						 <p>Geri dönüştürülmüş yapı malzemeleri; inşaat, dekorasyon ve peyzaj projelerinde güvenle kullanılabilir.</p>
+					 </div>
+					 <div class="faq-item">
+						 <h3>Projeniz istihdama nasıl katkı sağlıyor?</h3>
+						 <p>Atık toplama, ayrıştırma ve üretim süreçlerinde yeni iş imkanları doğuyor. Böylece yerel istihdam artıyor.</p>
+					 </div>
+					 <div class="faq-item">
+						 <h3>Malzemelerinizin dayanıklılığı nasıl?</h3>
+						 <p>Ürünlerimiz laboratuvar testlerinden geçirilerek yüksek dayanıklılık ve kalite standartlarına uygun şekilde üretilmektedir.</p>
+					 </div>
+				 </div>
+</section>
+
+			 </section>
